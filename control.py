@@ -11,7 +11,7 @@ from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton, ReplyKeybo
 from aiogram.utils import executor
 from database import Database
 
-API_TOKEN = 'BU_YERGA_BOT_TOKENINI_YOZING'
+API_TOKEN = '9278253085:AAEtM14ZAWRtogPRVs2qpu9vnF-JBgC_bXQ'
 ADMIN_LOGIN = 'shaxriy177'
 ADMIN_PASSWORD = 'shaxriy177'
 
